@@ -93,4 +93,46 @@ Security isn't an afterthought, design with it in mind
 
 **Penetration testers** - responsible for testing the security of an application
 
-# Operational Securitys
+# Operational Security
+Opsec  aims to maintain a secure environment for an organisaton's everyday operations
+
+**Assets identification** - figure out what items are the most important to protect. These are "critial infromation assets"
+
+**Threat identification** - what could possibly go wrong?
+
+**Vulnerability identification** - take action to defend vulnerabilities through passwords, cameras etc
+
+**Access control** - decide who gets to access sensitive data, audited regularly to update permissions
+
+**Monitoring** - monitor for new threats and adapt accordingly
+
+Opsec is about identifying critical information, seeing what could be a threat or a vulnerability, and implementing measures to protect against them
+
+**Change management** - any changes done must be done in a secure manner
+
+Staff should be trained on security awareness, including phishing attacks, strong passwords, and proper handling of sensitive info
+
+## OpSec Responsibility
+responsibility falls on InfoSec team, led by the CISO, who works closely with IT, HR, and Legal
+
+Testing of OpSec measures is often done by internal or external consultants and pentesters to identify weaknesses and fix them before hackers can exploit them
+
+# Disaster Recovery and Business Continuity
+The goal of disaster recovery and Business continuity is to minimise downtime and data loss following a catastrophic event. A DR plan includes how to back up data, replicate systems, and fallover to altenative sites/systems
+
+## Disaster Recovery
+DR focuses on restoring the essential systems as quickly as possible
+
+## Business Continuity
+BC is a broader plan. It means figuring out how to maintiain operations during and after a disruption
+
+A good DR/BC strategy is essential for protecting against financial losses, maintaining customer trust, and safeguarding reputation
+
+## Responsibiliity
+DR and BC responsibility falls to a dedicated team within an organisation, usually led by a business continuity manager or a similar role.
+
+They set **recovery time objectives** and **recovery point objectives** and design strategies to meet these goals.
+
+Pentesters will help test these plans and prove if they actually work in the real world
+
+# Cloud Security
