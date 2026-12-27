@@ -136,3 +136,62 @@ They set **recovery time objectives** and **recovery point objectives** and desi
 Pentesters will help test these plans and prove if they actually work in the real world
 
 # Cloud Security
+Cloud is like a shared storage facility, which needs it's own security
+
+You rely on the provider's management for certain parts of security. You take care of your own data and applications, this is the **shared responsibility model**
+
+some things that can go wrong are **data breaches**, where your data is stolen, **insecure APIs**, where unauthorised people can enter, or **misconfigured cloud storage**, where improper settings expose your data to the public, or if someone can gain control over your account without your permission, they can **hijack your account**
+
+## Key Areas of Cloud Security
+**Data protection** - encrypting both stored data and data in transit
+
+**Identity and Access Management** - ensuring only authorised users can see certain data
+
+**Network Security** - protecting data as it moves through the network
+
+**compliance** and **governance** - adhering to laws and regulations about data handling
+
+## Responsibility
+**Cloud service providers** - handle overall security infrastructure of the cloud
+
+**You** - responsible for implementing a strong password, managing user access, and safeguarding your data
+
+**Security teams** - develop strategies and conduct risk assessments
+
+Ongoing testing of cloud security through penetration testing is essential as new tools are always emerging
+
+This means that cloud security will need constant updating to defend against new threats
+
+# Physical Security
+The protection of the actual hardware - servers, network equipment, printed documents
+
+If one security measure fails, there should be others in place to maintain protection
+
+Why it's important:
+- protects expensive equipment and critical data
+- keeps employees and visitors safe
+- helps prevent disruptions and keep the normal workflow
+- follows regulatory compliance
+
+## Responsibility
+Physical security responsibility falls to a dedicated department usually, who report to a CISO or CSO, working closely with HR and IT
+
+**Facilities management team** - maintain building and ensure security measures are in place and functioning
+
+**IT security team** - secure hardware and network equipment
+
+**All employees** - all given a role or instructions for security protocols
+
+Physical security must also be penetration tested by a **red teamer**
+
+Some vulnerabilities could be:
+- doors or windows left unlocked
+- easily pickable locks
+- lack of fencing or surveilance around the perimeter
+- improper handling of keys or access cards
+- poor lighting/visibility
+- servers or network devices that are accessible to anyone
+- weak protocols for handling visitors within a secure area
+- computers left unlocked in a public space
+
+Physical security is just as crucial as cybersecurity. Your digital security can be amazing but it's pointless if they can walk in and see all your sensitive data in person
