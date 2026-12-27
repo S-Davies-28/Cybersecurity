@@ -167,7 +167,7 @@ The protection of the actual hardware - servers, network equipment, printed docu
 
 If one security measure fails, there should be others in place to maintain protection
 
-Why it's important:
+### Why it's important:
 - protects expensive equipment and critical data
 - keeps employees and visitors safe
 - helps prevent disruptions and keep the normal workflow
@@ -184,7 +184,7 @@ Physical security responsibility falls to a dedicated department usually, who re
 
 Physical security must also be penetration tested by a **red teamer**
 
-Some vulnerabilities could be:
+### Some vulnerabilities could be:
 - doors or windows left unlocked
 - easily pickable locks
 - lack of fencing or surveilance around the perimeter
@@ -195,3 +195,99 @@ Some vulnerabilities could be:
 - computers left unlocked in a public space
 
 Physical security is just as crucial as cybersecurity. Your digital security can be amazing but it's pointless if they can walk in and see all your sensitive data in person
+
+# Mobile Security
+Your mobile device is like a treasure chest with loads of sensitive information on it that you carry everywhere
+
+Hackers will try to steal your personal info, corrupt your device, or expose your data
+
+The data we're trying to protect - contacts, messages, bank info, corporate data and business documents
+
+## Device Protection
+**Device security** - prevent unauthorised access through passwords, faceID etc.
+
+**Data security** - encrypt data so that if an attacker has access to your data, it cannot be read, and that backups are made
+
+**network security** - secure communication protocols are essential to ensure the data between your device and other services are confidential
+
+**Application security** - controling what apps you download and what each app can access, only giving nessecary permissions
+
+## Responsibility
+**IT departments** - implement + manage security solutions like device encryption and secure networks
+
+**CISO** - assess risks with mobile use and general security strategies and compliance with legal requirements
+
+**Security teams** - test security measures through pentesting
+
+**IT security managers** - oversee daily operations, ensure policies are followed, tools function, and adapting to new threats
+
+Mobile devices bridge the gap between personal and professional for many of us, so are a huge target
+
+# Internet of Things Security
+IoT is the network of everyday objects which connect to the internet like smart home devices or fitness trackers or even cars. Since these are so integrated into our daily lives, it is essential that they are secured
+
+IoT devices have limited processing power and memory, so security features are hard to implement. Many of these devices are deployed at once so have a high chance of one being hacked. A hacked smart device could escalate to someone having control over your whole network
+
+## Responsibility
+Overall management falls to the company's infoSec team, led by the CISO or a dedicated IoT security manager. However sometimes the responsibility is shared between others:
+- **Device manufacturers** are the architechts who design the devices with security in mind to begin with
+- **Network administrators** secure the networks that the IoT devices connect to
+- **Application developers** ensure that the applications that interact with these devices are secure
+
+# Distributed Denial of Service
+a **DDoS** attack is a malicious attempt to interrupt the normal function of a website, server, or online service by overwhelming it with a flood of internet traffic. Where a **DoS** attack comes from a single source, a **DDoS** attack comes from multiple locations, usually infected computers (called a **botnet**)
+
+## How it works
+The attacker sends a command to the **botnet** telling all the infected devices to send requests to the victim simultaneously. This surge of traffic uses all the target's bandwidth and processing capacity causing it to slow down or crash. This prevents legitimate users accessing the service
+
+## Impact
+IoT devices are common targets for a botnet
+
+the main impacts are **financial** - the businesses can lose money from lost sales, and **reputational** - a prolonged outage can damage customer trust and divert customers to competitors
+
+DDoS attacks can be used as a smokescreen to perform more nefarious activities because the security teams are busy with the attack
+
+## Ransomware
+Ransomware infects a server, network or computer and encrypts valuable files so that they become inaccesible. They then demand a payment in exchange for a decryption key
+
+Goal is pretty much always financial gain
+
+## How it works
+WannaCry was a ransomware in 2017 that took over things like the NHS demanding payments in Bitcoin
+
+The ransomware usually initially enters via a deceptive phishing email or some other form of infiltration
+
+Paying the ransom never gaurantees release of the files and also marks the victim for future attacks because the attackers know that they will pay
+
+## Impact
+Ransomware is dangerous in critical sectors like healthcare as it can endanger lives
+
+**Data loss** is a big concern, as well as **reputational** and **financial** damage
+
+# Social Engineering
+Relies on decieveing people into revealing confidential information or taking actions that compromise security.
+
+## How it works
+### Some examples are:
+- **Phishing** - a deceptive email that appears to come from a legitimate source which can capture your sensitive information
+
+- **Pretexting** - creating a fake scenario to extract information, for example calling you claiming to be from the IT department asking for your login details
+
+- **Baiting** - using the promise of something to lure victims into a trap e.g. leaving a USB labelled "Employee Salaries", so the employee finds it cna plugs it in because they were curious
+
+- **Tailgating** - someone holding the door for you to be polite, allowing you access into a secure area
+
+- **Quid pro quo** - offering a benefit in exchange for information or access e.g. offering to upgrade software for free in exchange for login details
+
+## Impact
+**Data breaches** - unauthorised access to sensitive data, can affect millions of users
+
+**Financial losses** - self explanatory
+
+**Reputational damage** - self explanatory
+
+**Operational disruption** - critical systems can become compromised leading to downtime
+
+social engineering allows sophisticated technological defences to be bypassed by the weakest link: people
+
+# Insider Threat
