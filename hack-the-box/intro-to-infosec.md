@@ -291,3 +291,31 @@ Relies on decieveing people into revealing confidential information or taking ac
 social engineering allows sophisticated technological defences to be bypassed by the weakest link: people
 
 # Insider Threat
+Refers to employees, contractors, or business partners who have authorised access and could misuse their privileges
+
+**Malicious insiders** - aim to steal sensitive info, sabotage systems or commit fraud for personal gain, revenge or to benefit another organisation
+
+**Negligent insiders** - accidentally cause harm
+
+**Compromised insiders** - external attackers gain access to an insider's credentials, then operate as them
+
+Insider threats are hard to detect because it usually doesn't look much different from their normal activity
+
+## How it works
+Insider threats follow the **insider threat kill chain**. This works in stages:
+- **Motivation** - the insider develops a reason to act against the organisation
+- **Planning** - they assess their privileges and identify valuable assets to exploit
+- **Preparation** - gathering nessecary tools or info to execute their plan
+- **Execution** - malicious activity is taken, including data theft, system sabotage or unauthorised sharing of confidential information
+- **Concealment** - atempts to avoid detection by covering their tracks by deleting logs, using others' credentials or disguising their activities as normal tasks
+
+Since insiders act inside a trusted environment, their actions usually dont raise red flags. They likely know the security measures in place and how to avoid them
+
+## Impact
+**Financial impact** can be from direct theft to the cost associated with dealing with the problem caused. **Reputational damage** can also be caused by an insider breach, leading to loss of business and decreased market value
+
+If intellectual property is stolen, an organisation can lose it's competitive edge. Internal morale and trust can be damaged too.
+
+If data protection laws are broken there will be substantial fines
+
+**Legal ramifications** can extend to lawsuits, with affected customers or partners filing suits for damages, while shareholders of public companies might sue for negative impact to stock value. All in all, it's very very bad for the company
