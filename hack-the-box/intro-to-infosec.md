@@ -319,3 +319,20 @@ If intellectual property is stolen, an organisation can lose it's competitive ed
 If data protection laws are broken there will be substantial fines
 
 **Legal ramifications** can extend to lawsuits, with affected customers or partners filing suits for damages, while shareholders of public companies might sue for negative impact to stock value. All in all, it's very very bad for the company
+
+# Advanced Persistent Threats
+Continuous cyber attack where an attacker gains access but also remains undetected for a long time. These require significant resources and planning, so are usually state sponsored or done by criminal organisations
+
+The primary objective is **long-term access** to sensitive info or critical systems
+
+Some APTs aim to disrupt critical infrastructure like power grids or communication networks
+
+## How it works
+It begins with **reconnaissance**, where the attackers gather information on the target. Then the initial **infiltration**, often via phishing emails or exploiting vulnerabilities. Once inside, the attackers establish a foothold by installing malware and creating backdoors
+
+They then escalate priviliges and compromise systems. They then attempt to sneakily transfer valuable info out of the network. Since they have so many backdoors, if discovered they can sometimes get back in
+
+## Impact
+APT attacks can be devastating, the **financial** cost from theft of sensitive info, cost of recovery, and operational downtime can seriously affect an organisation. This also leaves room for **reputational** damage
+
+**Legal** compliances often follow, with big fines, and potential lawsuits. APTs can also lead to increased security costs and psychological impacts on employees
