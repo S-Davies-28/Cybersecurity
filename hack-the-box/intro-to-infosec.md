@@ -336,3 +336,5 @@ They then escalate priviliges and compromise systems. They then attempt to sneak
 APT attacks can be devastating, the **financial** cost from theft of sensitive info, cost of recovery, and operational downtime can seriously affect an organisation. This also leaves room for **reputational** damage
 
 **Legal** compliances often follow, with big fines, and potential lawsuits. APTs can also lead to increased security costs and psychological impacts on employees
+
+# Threat Actors
