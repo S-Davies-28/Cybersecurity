@@ -338,3 +338,25 @@ APT attacks can be devastating, the **financial** cost from theft of sensitive i
 **Legal** compliances often follow, with big fines, and potential lawsuits. APTs can also lead to increased security costs and psychological impacts on employees
 
 # Threat Actors
+A threat actor team is a group of people working together to carry out cyber attacks. They're the same as a red team, but where a red team acts to secure a company, threat actors have malicious intent
+
+**Programmers** create malware to exploit systems, **network specialists** navigate digital infrastructure to locate weak points. **Social engineers** use psychological manipulation to decieve individuals into revealing sensitive info. **Data analysts** process stolen info to extract intelligence, and the whole operation is overseen by a **team leader** who coordinates the attack
+
+A threat actor may also be an individual with a very diverse skill set
+
+An **exfiltration specialist** safely extracts data or deploys ransomware while avoiding detection and covering tracks
+
+### They may use many tools:
+- the recon specialist may use network scanners, OSINT, and social engineering
+- malware, rootkits, or custom scripts may be used to gain access
+- encrypted communication, data obfuscation, and VPNs may be used to reduce the trace
+
+They will refrain from loud methods of access like brute forcing because they trigger alarms and get them caught
+
+## Objectives
+Primary objective - infiltrate and exploit
+Motivations - **Financial** or **espionage** for governments or corporations
+
+Political, religious, or social **ideologies** can also be a motivator for some teams. There are a million different motivations a threat actor(s) could have
+
+# Red team
