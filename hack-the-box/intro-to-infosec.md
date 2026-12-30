@@ -360,3 +360,59 @@ Motivations - **Financial** or **espionage** for governments or corporations
 Political, religious, or social **ideologies** can also be a motivator for some teams. There are a million different motivations a threat actor(s) could have
 
 # Red team
+A specialised group of cybersecurity professionals who pentest an organisation - they test not just the technology but the people too and physical security
+
+A typical red team is made from people with different specialties. A red team is basically a team of threat actors that act for good to test the companies defenses
+
+## Purpose
+Primary purpose is to improve an organisation's security by identifying weaknesses regular checks might miss
+
+Red team engagements are usually long term projects - weeks or months
+
+Most people in the company don't know that the attack is happening so that the responses are genuine
+
+They document everything they do for the organisation in detail
+
+Then, at the end they produce a report including how they got in, what they could access and how to strengthen their defenses. This report is usually shown to the CISO
+
+Some improvements that they could suggest are employee training, upgrading technology, or improving physical security
+
+## Objectives
+They focus heavily on the human aspect
+
+They also assess current employee training and how it can be enhanced. Third party vendors that work with the organisation are also investigated
+
+# Blue Team
+The group who protect a company
+
+### The team usually consists of:
+
+- **Security analysts** who monitor networks constantly for suspicious activity
+- **Incident responders** who react to breaches, containing the threat and mitigate any damage
+
+- **Threat hunters** who proactively search for hidden threats or vulnerabilities inside the system before they can be exploited by the bad guys
+
+- **Security engineers** who design, implement, and maintain security measures
+
+- The **security operations centre**, which is staffed 24/7 and coordinates all security activities
+
+## Purpose
+The primary mission is to protect an organisation's digital assets from cyber threats. They focus on **prevention** by implementing security measures like firewalls, intrusion detection systems etc. as a deterrent to attackers. They **monitor** the system constantly scanning for threats to identify threats
+
+When a threat is detected, they are trained to respons quickly and contain the threat before too much damage is caused
+
+Blue teamers must keep learning and adapting to stay one step ahead of attackers as tech changes so fast
+
+The blue team is like the immune system of an organisation
+
+## Objectives
+### The blue team focuses on 4 main objectives:
+- **Continuous monitoring** - tools like Security Information and Event Management, **SIEM** and Intrusion Detection Systems, **IDS**, Endpoint Detection and Response, **EDR** to identify potential security issues, detect unauthorised devices, and spot patterns
+
+- **Implementing security controls** - firewalls, to manage traffic, access controls to restrict data and system access etc.
+
+- **Incident response** - when a security incident happens, the incident response team follow a structured approach to investigate the breach, contain it and eradicate it, and learn from it
+
+- **Collaboration and training** - working with other departments to align security measures and protocols, and educate employees
+
+# Purple Team
