@@ -416,3 +416,52 @@ The blue team is like the immune system of an organisation
 - **Collaboration and training** - working with other departments to align security measures and protocols, and educate employees
 
 # Purple Team
+The purple team is where red and blue teams come together to work
+
+## Composition of purple team
+### Purple team includes members from both red team and blue team:
+- **Penetration testers**/ethical hackers who attempt to break into systems and exploit vulnerabilities
+
+- **Incident responders** and **security analysts** who detect attacks, respond to incidents, and mitigate damage
+
+In a purple team, they work together
+
+## Purpose
+Enhance an organisation's overall security posture
+
+### By combining security efforts, they aim to:
+- Improve security defenses
+- Enhance detection and response
+- Encourage continuous improvement
+
+### Purple teams strive to achieve the following objectives:
+- **Collaborative security testing** - red team members will simulate attacks while blue team members defend in real time
+
+- **Knowledge sharing and skill development** - they can exchange their expertise, which helps each side understand the other's goals better
+
+- **Continuous monitoring and adaptation** - they will jointly monitor the latest threats, vulnerabilities, and defense mechanisms
+
+- **Enhanced incident response** - Purple teams allow for faster development and make the team more coordinated when responding to threats
+
+# Chief Information Security Officer
+A senior level executive who shapes the strategy and programs to protect the business from cyber threats and ensure all sensitive data is confidential, untampered, and available to those who need it
+
+They develop security strategies, implement policies, and manage risk, which involves identifying vulnerabilities, determining how to fix it, and assessing acceptable risk levels
+
+In a security incident, the CISO oversees the response team. They also establish and enforce security policies, standards and controls. **Collaboration** is a key aspect of their role, working with executives accross departments and to align security measures
+
+## Purpose
+To ensure the organisation's assets are protected from threats
+
+The CISO works with other executives to ensure that the business operates properly while implementing security measures
+
+The CISO ensures that the **CIA** are met - Confidentiality, Integrity, and Availability of data
+
+## Incident handling
+The CISO will take lead in coordinating response efforts accross teams
+
+Daily activities might include reviewing security reports, meeting with executives to discuss security strategies' alignment with business objectives, overseeing risk assessments, or responsing to an incident if one occurs
+
+The CISO must also stay updated on the latest cybersecurity threats and trends
+
+# Penetration Testers
