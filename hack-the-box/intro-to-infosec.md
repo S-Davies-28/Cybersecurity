@@ -465,3 +465,34 @@ Daily activities might include reviewing security reports, meeting with executiv
 The CISO must also stay updated on the latest cybersecurity threats and trends
 
 # Penetration Testers
+Someone who acts like a real hacker but without the malicious intent to test a company's security
+
+### Key functions of a penetration tester:
+- **Ethical hacking** - simulating attacks on systems to find vulnerabilities
+
+- **Identifying security flaws** - using tools or techniques to find weaknesses hackers might exploit
+
+- **Reporting findings** - communicate the findings to the organisation's management and IT teams and recommend solutions
+
+- **Continuous learning** - staying updated on the latest techniques, tools, and security practices to stay one step ahead of cyber criminals
+
+### Penetration testers share a similar skill set:
+- **Technical expertise** - in depth knowledge of OS, programming languages, network protocols, and common software vulnerabilities
+
+- **Analytical thinking** - methodically test systems and interpret results
+
+- **Communication skills** - writing detailed reports and explaining complex findings in a non-technical way for stakeholders who aren't technical
+
+Pentesters may be part of the organisation's internal team or hired from a cybersecurity firm
+
+## Purpose
+Primary purpose is to simulate real world cyber attacks to identify vulnerabilities in an organisation's infrastructure
+
+They don't just identify vulnerabilities but assess the assosiated risks too and provide fixes based on potential impact
+
+They may also educate staff about potential attack vectors like phishing, social engineering etc.
+
+## Impact
+Aswell as reducing risk of data breaches, regular pentesting shows that an organisation is committed to protecting sensitive data and are adhering to compliance
+
+They typically report to a CISO, collaborating with whoever is relevant
