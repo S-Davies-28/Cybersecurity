@@ -496,3 +496,65 @@ They may also educate staff about potential attack vectors like phishing, social
 Aswell as reducing risk of data breaches, regular pentesting shows that an organisation is committed to protecting sensitive data and are adhering to compliance
 
 They typically report to a CISO, collaborating with whoever is relevant
+
+# Security Operations Centre
+A SOC is a centralised unit who act as the core or an organisation's cybersecurity operations. A SOC is staffed with a diverse team of cybersecurity professionals, each with an area of expertise
+
+**SOC analysts** are the primary defenders who monitor alerts, investigate suspicious activities, and respond to incidents. They are typically organised into 3 tiers:
+- **Tier 1** analysts - handle initial alerts and basic threat analysis
+
+- **Tier 2** analysts - manage more complex incidents, conduct deeper investigations, and mentor their junior counterparts
+
+- **Tier 3** analysts - serve as incident responders, tackle critical security issues, and perform advances threat analysis
+
+The **SOC manager** oversees the operation, coordinating activities, managing the team, and ensures procedures and objectives are followed
+
+**Threat hunters** proactively search for hidden threats that may have evaded standard detection. **Security engineers/architechts** maintain and enhance the SOC's technological infrastructure and tools
+
+## Purpose
+Primary purpose - guard an organisation's digital landscape
+
+a SOC enables reapid response to incidents, and maintains business continuity
+
+The SOC falls under the responsibility of a CISO, and the SOC team works closely with **IT departments** and **Management and executive teams**
+
+The SOC provides valuable insights and metrics useful to enhance the overall security posture of the organisation
+
+# Bug Bounty Hunter
+Skilled cybersecurity proffessionals who work on their own to find vulnerabilities in digital assets (software, websites, or complex systems)
+
+## Bug bounty programs
+Organisations will implement a bug bounty program to invite bug bounty hunters to find bugs and report it to them. They reward them with public recognition and usually, financial compensation.
+
+More severe flaw found = more money. Bug bounty programs can be public or invite only
+
+### Bug bounty programs are ususally structured around these key components:
+- **Scope definition** - a detailed description of what is off limits and what they can test
+
+- **Rules of engagement** - outline what actions are allowed/prohibited to ensure legal and ethical boundaries are followed, protecting both parties
+
+- **Reward structure** - the compensation is clearly defined, typically tiered, with rewards varying on severity and potential impacts of the vulnerability
+
+## Purpose
+To enhance an organisation's security posture by inviting others to find and report vulnerabilities.
+### Organisations can achieve multiple objectives:
+- **Identify hidden vulnerabilities** - an external perspective is useful
+
+- **Improve security posture** - identified vulnerabilities are remedied
+
+- **Conduct cost effective testing** - allows access to high talent individuals without hiring anyone
+
+- **encourage responsible disclosure** - establish and maintain an ethical and legal channel for cybersecurity researchers to report vulnerabilities
+
+### For hunters, benefits/opportunities include:
+- **Skill enhancement and application** - test skill in the real world
+
+- **Earn substantial rewards** - recieve financial compensation
+
+- **Gain industry recognition** - build respect and visibility to the cybersecurity community
+
+- **Contribute to cybersecurity advancement** - help create a safer digital world
+
+# Reccomendations
+## What am I doing this for?
+I'm learning and teaching myself about cybersecurity mainly because I find it interesting and I like the idea of understanding this whole digital world most people don't even know exists, but is so important to our lives and will only increase in importance
